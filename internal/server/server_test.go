@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/assaneko/workstation-probe/internal/config"
+	"github.com/5o1/workstation-probe/internal/config"
 )
 
 func TestBuild_AccessLogIncludesRequestID(t *testing.T) {

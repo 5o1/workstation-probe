@@ -56,7 +56,7 @@ cd my-blog
 hugo mod init github.com/me/my-blog
 # Or, if your site is already a Go module, just add the import:
 
-hugo mod get github.com/assaneko/workstation-probe/webview/hugo@latest
+hugo mod get github.com/5o1/workstation-probe/webview/hugo@main   # see docs/integrate-with-hugo.md for why not @latest
 ```
 
 In your site's `hugo.yaml`:
@@ -64,7 +64,7 @@ In your site's `hugo.yaml`:
 ```yaml
 module:
   imports:
-    - path: github.com/assaneko/workstation-probe/webview/hugo
+    - path: github.com/5o1/workstation-probe/webview/hugo
 ```
 
 In your site's `layouts/_default/baseof.html` (or wherever you load

@@ -53,5 +53,5 @@ breaking changes between `0.x` releases are expected.
 - The `nvml` build tag requires `libnvidia-ml.so` at runtime.
 - Configuration schema will change in `0.2.x`; do not pin to `0.1.0` for long.
 
-[Unreleased]: https://github.com/assaneko/workstation-probe/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/assaneko/workstation-probe/releases/tag/v0.1.0
+[Unreleased]: https://github.com/5o1/workstation-probe/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/5o1/workstation-probe/releases/tag/v0.1.0

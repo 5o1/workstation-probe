@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/assaneko/workstation-probe/internal/metrics"
+	"github.com/5o1/workstation-probe/internal/metrics"
 )
 
 // fakeCollector returns canned samples and records warmup calls.

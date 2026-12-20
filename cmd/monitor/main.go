@@ -19,16 +19,16 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/assaneko/workstation-probe/internal/config"
-	"github.com/assaneko/workstation-probe/internal/lock"
-	"github.com/assaneko/workstation-probe/internal/cpu"
-	"github.com/assaneko/workstation-probe/internal/gpu"
-	"github.com/assaneko/workstation-probe/internal/logging"
-	"github.com/assaneko/workstation-probe/internal/memory"
-	"github.com/assaneko/workstation-probe/internal/metrics"
-	"github.com/assaneko/workstation-probe/internal/server"
-	"github.com/assaneko/workstation-probe/internal/server/handlers"
-	"github.com/assaneko/workstation-probe/internal/storage"
+	"github.com/5o1/workstation-probe/internal/config"
+	"github.com/5o1/workstation-probe/internal/lock"
+	"github.com/5o1/workstation-probe/internal/cpu"
+	"github.com/5o1/workstation-probe/internal/gpu"
+	"github.com/5o1/workstation-probe/internal/logging"
+	"github.com/5o1/workstation-probe/internal/memory"
+	"github.com/5o1/workstation-probe/internal/metrics"
+	"github.com/5o1/workstation-probe/internal/server"
+	"github.com/5o1/workstation-probe/internal/server/handlers"
+	"github.com/5o1/workstation-probe/internal/storage"
 )
 
 func main() {

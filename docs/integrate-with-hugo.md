@@ -19,29 +19,33 @@ Add the module to your site configuration. Pick the format matching your setup:
 ```yaml
 module:
   imports:
-    - path: github.com/assaneko/workstation-probe/webview/hugo
+    - path: github.com/5o1/workstation-probe/webview/hugo
 ```
 
 **`hugo.toml`:**
 ```toml
 [module]
   [[module.imports]]
-    path = "github.com/assaneko/workstation-probe/webview/hugo"
+    path = "github.com/5o1/workstation-probe/webview/hugo"
 ```
 
 **`config.toml` (legacy):**
 ```toml
 [module]
   [[module.imports]]
-    path = "github.com/assaneko/workstation-probe/webview/hugo"
+    path = "github.com/5o1/workstation-probe/webview/hugo"
 ```
 
 Then download the module:
 
 ```bash
-hugo mod get github.com/assaneko/workstation-probe/webview/hugo@latest
+hugo mod get github.com/5o1/workstation-probe/webview/hugo@main
 hugo mod tidy
 ```
+
+Use `@main` rather than `@latest`: the `webview/hugo/v0.1.0` tag still declares
+the old module path `github.com/assaneko/...`, so Go rejects that tag when it is
+requested under `github.com/5o1/...`.
 
 Verify the module is listed in `go.mod`:
 
@@ -49,9 +53,9 @@ Verify the module is listed in `go.mod`:
 grep workstation-probe go.mod
 ```
 
-Should show a line like:
+Should show a line like (a pseudo-version of the `main` commit):
 ```
-require github.com/assaneko/workstation-probe/webview/hugo v0.1.0
+require github.com/5o1/workstation-probe/webview/hugo v0.1.1-0.20261221000000-0123456789ab
 ```
 
 ## Step 2: Include the frontend scripts

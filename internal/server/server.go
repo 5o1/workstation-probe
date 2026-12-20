@@ -10,9 +10,9 @@ import (
 	"net/http"
 	"strconv"
 
-	"github.com/assaneko/workstation-probe/internal/config"
-	"github.com/assaneko/workstation-probe/internal/cors"
-	"github.com/assaneko/workstation-probe/internal/middleware"
+	"github.com/5o1/workstation-probe/internal/config"
+	"github.com/5o1/workstation-probe/internal/cors"
+	"github.com/5o1/workstation-probe/internal/middleware"
 )
 
 // Addr formats a validated TCP listen address from the configured host/port.
