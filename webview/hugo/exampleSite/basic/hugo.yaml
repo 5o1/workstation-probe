@@ -24,4 +24,4 @@ content:
 # free of absolute paths — clone the repo anywhere, no edits needed.
 module:
   imports:
-    - path: github.com/assaneko/workstation-probe/webview/hugo
+    - path: github.com/5o1/workstation-probe/webview/hugo

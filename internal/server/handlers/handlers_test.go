@@ -9,10 +9,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/assaneko/workstation-probe/internal/cpu"
-	"github.com/assaneko/workstation-probe/internal/memory"
-	"github.com/assaneko/workstation-probe/internal/metrics"
-	"github.com/assaneko/workstation-probe/internal/storage"
+	"github.com/5o1/workstation-probe/internal/cpu"
+	"github.com/5o1/workstation-probe/internal/memory"
+	"github.com/5o1/workstation-probe/internal/metrics"
+	"github.com/5o1/workstation-probe/internal/storage"
 )
 
 // fakeModule is the minimum stub that satisfies metrics.Module for these

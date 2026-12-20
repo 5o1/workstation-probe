@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/assaneko/workstation-probe/internal/cors"
+	"github.com/5o1/workstation-probe/internal/cors"
 )
 
 func TestLoad_Valid(t *testing.T) {

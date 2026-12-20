@@ -8,7 +8,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/assaneko/workstation-probe/internal/metrics"
+	"github.com/5o1/workstation-probe/internal/metrics"
 )
 
 // nowUTC is a package-level indirection so tests can swap it.

@@ -1,13 +1,13 @@
-module github.com/assaneko/workstation-probe
+module github.com/5o1/workstation-probe
 
 go 1.25.0
 
-require gopkg.in/yaml.v3 v3.0.1
-
 require (
-	github.com/NVIDIA/go-nvml v0.13.3-0 // indirect
-	golang.org/x/time v0.15.0 // indirect
+	golang.org/x/time v0.15.0
+	gopkg.in/yaml.v3 v3.0.1
 )
+
+require github.com/NVIDIA/go-nvml v0.13.3-0
 
 require (
 	github.com/ebitengine/purego v0.10.0 // indirect

@@ -13,7 +13,7 @@ import (
 
 	"gopkg.in/yaml.v3"
 
-	"github.com/assaneko/workstation-probe/internal/cors"
+	"github.com/5o1/workstation-probe/internal/cors"
 )
 
 // Config is the root of the YAML document.

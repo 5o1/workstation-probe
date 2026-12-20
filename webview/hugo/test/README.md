@@ -25,7 +25,7 @@ The test site resolves the module import through Go's standard `replace`
 directive in `../exampleSite/basic/go.mod`:
 
 ```go
-replace github.com/assaneko/workstation-probe/webview/hugo => ../..
+replace github.com/5o1/workstation-probe/webview/hugo => ../..
 ```
 
 The path is **relative** (`../..` from the example site lands on the

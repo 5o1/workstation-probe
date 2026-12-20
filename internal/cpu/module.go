@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/assaneko/workstation-probe/internal/metrics"
+	"github.com/5o1/workstation-probe/internal/metrics"
 )
 
 // Module is the cpu sub-module's public type. It implements metrics.Module.

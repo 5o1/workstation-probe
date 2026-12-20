@@ -4,7 +4,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/assaneko/workstation-probe/internal/metrics"
+	"github.com/5o1/workstation-probe/internal/metrics"
 )
 
 // moduleHealth is the per-module entry in the /health response.
